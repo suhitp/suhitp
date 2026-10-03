@@ -1,8 +1,8 @@
-# Hello everyone 👋 I am Suhit.
+# Hello everyone 👋 I am Suhit Patil.
 
-- 📱 iOS Developer with 13+ Years exerience building higly scalable and performant iOS and tvOS applications for large userbase.
-- 🚀 9+ of Experience of using Swift in Production. 
-- 🚀 2+ Years of experience of using SwiftUI and Combine.
+- 📱 iOS Developer with 15+ Years exerience building higly scalable and performant iOS and tvOS applications for large userbase.
+- 🚀 10+ of Experience of using Swift in Production. 
+- 🚀 5+ Years of experience of using SwiftUI and Combine.
 - 💻 Passionate about coding and technology in general.
 - 🎯 Always up for building large scale applications with great user experience.
 - 🙌🏻 Open source supporter and contributer.
