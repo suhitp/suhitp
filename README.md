@@ -9,7 +9,7 @@ Mobile architect in Pune.
 - **Tools:** Claude, Claude Code CLI, GitHub Copilot, Cursor, OpenCode
 - **Primary stack:** Claude Code with Xcode MCP and XcodeBuildMCP, so agents can build and test iOS code
 - **Setup:** skills, hooks and AGENTS.md for Claude Code and GitHub Copilot
-- **Review:** riskier changes get closer review, and I merge only code I can explain
+- **Workflow:** agent changes are built, tested and reviewed before they are merged
 
 ## Skills
 - **Architecture:** Clean Architecture, MVVM-C, MVI (TCA-based), modularisation with SPM, dependency injection, offline-first data, design systems
@@ -19,6 +19,7 @@ Mobile architect in Pune.
 - **Leadership:** mentoring, hiring, architecture reviews
 
 ## Current focus
+- Clean Architecture and multi-module design with Swift Package Manager
 - SwiftUI apps with TCA-based MVI, Swift 6 and strict concurrency, and the Observation framework
 - Shared Kotlin Multiplatform networking and offline-first data for Android and iOS
 - A reusable SwiftUI design system
