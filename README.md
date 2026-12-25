@@ -1,15 +1,11 @@
 # Suhit Patil
 
-**Agents write the code. I design how they build, and own what ships.**
-Mobile architect in Pune.
-
-15+ years of iOS and tvOS across payments, streaming, education and commerce.
+Mobile architect in Pune with 15+ years of iOS and tvOS across payments, streaming, education and commerce.
 
 ## AI and agentic development
 - **Tools:** Claude, Claude Code CLI, GitHub Copilot, Cursor, OpenCode
 - **Primary stack:** Claude Code with Xcode MCP and XcodeBuildMCP, so agents can build and test iOS code
 - **Setup:** skills, hooks and AGENTS.md for Claude Code and GitHub Copilot
-- **Workflow:** agent changes are built, tested and reviewed before they are merged
 
 ## Skills
 - **Architecture:** Clean Architecture, MVVM-C, MVI (TCA-based), modularisation with SPM, dependency injection, offline-first data, design systems
