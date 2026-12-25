@@ -11,6 +11,13 @@ Mobile architect in Pune.
 - **Setup:** skills, hooks and AGENTS.md for Claude Code and GitHub Copilot
 - **Review:** riskier changes get closer review, and I merge only code I can explain
 
+## Skills
+- **Architecture:** Clean Architecture, MVVM-C, MVI (TCA-based), modularisation with SPM, dependency injection, offline-first data, design systems
+- **Languages:** Swift 6 (strict concurrency, async/await, actors, structured concurrency), Objective-C, Kotlin (intermediate), Kotlin Multiplatform (XCFramework)
+- **Frameworks:** SwiftUI, Observation, UIKit, Core Data, Combine, RxSwift, Apollo iOS, Sentry
+- **Delivery and security:** CI/CD, Fastlane, XCTest, UI testing, SSL pinning, secure API design
+- **Leadership:** mentoring, hiring, architecture reviews
+
 ## Current focus
 - SwiftUI apps with TCA-based MVI, Swift 6 and strict concurrency, and the Observation framework
 - Shared Kotlin Multiplatform networking and offline-first data for Android and iOS
@@ -35,9 +42,6 @@ Mobile architect in Pune.
 - [SwiftDevTools](https://github.com/suhitp/SwiftDevTools): hot reload, network logs and LLDB helpers for debug builds
 - [Xcode themes](https://github.com/suhitp/Xcode-theme): six themes, four dark and two light
 - [MovieDB-SwiftUI](https://github.com/suhitp/MovieDB-SwiftUI): a SwiftUI and Combine client
-
-## Stack
-Swift, SwiftUI, UIKit, Objective-C, Kotlin Multiplatform, Combine, Clean Architecture, MVI, SPM, Apollo iOS, Fastlane
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/suhitt/) · [X](https://twitter.com/suhit_patil) · [Medium](https://medium.com/@suhit) · [Stack Overflow](https://stackoverflow.com/users/1570808/suhit-patil)
